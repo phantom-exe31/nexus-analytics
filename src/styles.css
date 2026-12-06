@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme {
+  --color-midnight: #090d16; --color-slate: #151e2e; --color-electric: #377dff;
+  --color-ice: #8ab4ff; --color-cloud: #e7ecf5; --color-muted: #8995a8;
+  --font-heading: "Space Grotesk", system-ui, sans-serif; --font-body: "Inter", system-ui, sans-serif;
+}
+body { background: var(--color-midnight); color: var(--color-cloud); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-heading); letter-spacing: -0.02em; }
+:focus-visible { outline: 2px solid var(--color-electric); outline-offset: 2px; }
